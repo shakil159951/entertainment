@@ -10,7 +10,7 @@ DEVELOPER_NAME = "FARABI"
 
 # এখানে আপনার ২-৩টি (বা আরও বেশি) এক্সটার্নাল প্লেলিস্ট লিংক দিন
 EXTERNAL_PLAYLIST_URLS = [
-    "https://raw.githubusercontent.com/sm-monirulislam/SM-Movie-Hup-Auto-Update/refs/heads/main/Movie_Combined.m3u",
+    "https://raw.githubusercontent.com/sm-monirulislam/SM-Movie-Hup-Auto-Update/refs/heads/main/flixhub.m3u",
     "https://raw.githubusercontent.com/MRM3UK/New-try/refs/heads/main/Metflix_Playlist_1792332597030.m3u",
     "https://raw.githubusercontent.com/MRM3UK/New-try/refs/heads/main/Update%20Series.m3u",
 ]
